@@ -1,0 +1,7 @@
+{
+  "name": "AnimalApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
