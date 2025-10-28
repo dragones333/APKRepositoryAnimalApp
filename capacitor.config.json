@@ -1,0 +1,6 @@
+{
+  "appId": "com.animalapp.app",
+  "appName": "AnimalApp",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

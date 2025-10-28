@@ -1,0 +1,19 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Lista de Animales</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding lista-content">
+  <ion-list>
+    <ion-item *ngFor="let animal of animales" button routerLink="/detalle-animal" detail>
+      <ion-avatar slot="start">
+        <img [src]="animal.img" />
+      </ion-avatar>
+      <ion-label>
+        <h2>{{ animal.nombre }}</h2>
+        <p>{{ animal.descripcionCorta }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

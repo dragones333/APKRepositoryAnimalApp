@@ -1,0 +1,21 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Detalle Animal</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding detalle-content">
+  <ion-card>
+    <img [src]="animal.img" alt="{{ animal.nombre }}" class="detalle-img"/>
+    <ion-card-header>
+      <ion-card-title>{{ animal.nombre }}</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p>{{ animal.descripcionLarga }}</p>
+      <p><strong>Hábitat:</strong> {{ animal.habitat }}</p>
+      <p><strong>Dieta:</strong> {{ animal.dieta }}</p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button expand="block" color="secondary" routerLink="/lista-animales">Volver a la Lista</ion-button>
+</ion-content>
